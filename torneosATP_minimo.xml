@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<torneosATP xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="torneosATP.xsd">
+	<torneo>
+		<nombre>Torneo 1</nombre>
+		<fechaIni>2017-05-21</fechaIni>
+		<fechaFin>2017-05-30</fechaFin>
+		<puntosATP>
+			<ronda puntos="50">2da ronda</ronda>
+			<ronda puntos="100">3era ronda</ronda>
+			<ronda puntos="200">cuartos</ronda>
+		</puntosATP>
+		<cuadro>
+			<cruce>
+				<jugador nombre="J1" rankingTorneo="200"></jugador>
+				<jugador nombre="J2" rankingTorneo="50"></jugador>
+			</cruce>
+		</cuadro>
+		<partidos>
+			<partido>
+				<tipo>individual masculino</tipo>
+				<jugadores>
+					<lado1>
+						<jugador nombre="J1" rankingTorneo="200"></jugador>
+					</lado1>
+					<lado2>
+						<jugador nombre="J2" rankingTorneo="50"></jugador>
+					</lado2>
+				</jugadores>
+				<resultado>
+					<set numero="1">
+						<juegos lado1="3" lado2="5"></juegos>
+					</set>
+				</resultado>
+			</partido>
+		</partidos>
+	</torneo>
+</torneosATP>

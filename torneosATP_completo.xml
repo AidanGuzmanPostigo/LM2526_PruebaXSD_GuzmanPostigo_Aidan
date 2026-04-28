@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<torneosATP xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="torneosATP.xsd">
+	<torneo>
+		<nombre>Torneo 1</nombre>
+		<fechaIni>2021-07-21</fechaIni>
+		<fechaFin>2021-07-26</fechaFin>
+		<puntosATP>
+			<ronda puntos="50">2da ronda</ronda>
+			<ronda puntos="100">3era ronda</ronda>
+			<ronda puntos="200">cuartos</ronda>
+			<ronda puntos="300">semis</ronda>
+			<ronda puntos="400">finalista</ronda>
+			<ronda puntos="500">ganador</ronda>
+		</puntosATP>
+		<cuadro>
+			<cruce numero="1">
+				<jugador nombre="J1" rankingTorneo="200"></jugador>
+				<jugador nombre="J2" rankingTorneo="50"></jugador>
+			</cruce>
+			<cruce numero="2">
+				<jugador nombre="J3" rankingTorneo="10"></jugador>
+				<jugador nombre="J4" rankingTorneo="1"></jugador>
+			</cruce>
+		</cuadro>
+		<partidos>
+			<partido estado="finalizado">
+				<tipo>individual masculino</tipo>
+				<jugadores>
+					<lado1>
+						<jugador nombre="J1" rankingTorneo="200"></jugador>
+					</lado1>
+					<lado2>
+						<jugador nombre="J2" rankingTorneo="50"></jugador>
+					</lado2>
+				</jugadores>
+				<resultado>
+					<set numero="1">
+						<juegos lado1="1" lado2="4"></juegos>
+						<puntosJuego lado1="0" lado2="15"></puntosJuego>
+					</set>
+				</resultado>
+			</partido>
+			<partido estado="finalizado">
+				<tipo>individual femenino</tipo>
+				<jugadores>
+					<lado1>
+						<jugador nombre="J3" rankingTorneo="10"></jugador>
+					</lado1>
+					<lado2>
+						<jugador nombre="J4" rankingTorneo="1"></jugador>
+					</lado2>
+				</jugadores>
+				<resultado>
+					<set numero="1">
+						<juegos lado1="3" lado2="5"></juegos>
+						<puntosJuego lado1="40" lado2="15"></puntosJuego>
+					</set>
+				</resultado>
+			</partido>
+		</partidos>
+	</torneo>
+	<torneo>
+		<nombre>Torneo 2</nombre>
+		<fechaIni>2026-04-28</fechaIni>
+		<fechaFin>2026-05-04</fechaFin>
+		<puntosATP>
+			<ronda puntos="50">2da ronda</ronda>
+			<ronda puntos="100">3era ronda</ronda>
+			<ronda puntos="200">cuartos</ronda>
+			<ronda puntos="300">semis</ronda>
+			<ronda puntos="400">finalista</ronda>
+			<ronda puntos="500">ganador</ronda>
+		</puntosATP>
+		<cuadro>
+			<cruce numero="1">
+				<jugador nombre="Jugador1" rankingTorneo="20"></jugador>
+				<jugador nombre="Jugador2" rankingTorneo="10"></jugador>
+			</cruce>
+			<cruce numero="2">
+				<jugador nombre="Jugador3" rankingTorneo="100"></jugador>
+				<jugador nombre="Jugador4" rankingTorneo="90"></jugador>
+			</cruce>
+		</cuadro>
+		<partidos>
+			<partido estado="en juego">
+				<tipo>dobles mixtos</tipo>
+				<jugadores>
+					<lado1>
+						<jugador nombre="Jugador1" rankingTorneo="20"></jugador>
+						<jugador nombre="Jugador2" rankingTorneo="10"></jugador>
+					</lado1>
+					<lado2>
+						<jugador nombre="Jugador3" rankingTorneo="100"></jugador>
+						<jugador nombre="Jugador4" rankingTorneo="90"></jugador>
+					</lado2>
+				</jugadores>
+				<resultado>
+					<set numero="2">
+						<juegos lado1="3" lado2="4"></juegos>
+						<puntosJuego lado1="15" lado2="30"></puntosJuego>
+					</set>
+				</resultado>
+			</partido>
+			<partido estado="en juego">
+				<tipo>dobles mixtos</tipo>
+				<jugadores>
+					<lado1>
+						<jugador nombre="Jugador3" rankingTorneo="100"></jugador>
+						<jugador nombre="Jugador2" rankingTorneo="10"></jugador>
+					</lado1>
+					<lado2>
+						<jugador nombre="Jugador1" rankingTorneo="20"></jugador>
+						<jugador nombre="Jugador4" rankingTorneo="90"></jugador>
+					</lado2>
+				</jugadores>
+				<resultado>
+					<set numero="3">
+						<juegos lado1="5" lado2="2"></juegos>
+						<puntosJuego lado1="AD" lado2="15"></puntosJuego>
+					</set>
+				</resultado>
+			</partido>
+		</partidos>
+	</torneo>
+</torneosATP>
